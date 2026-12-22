@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A free, browser-local revision workspace."><title>StudyForge — Your revision workspace</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar"><a class="brand" href="#dashboard"><span class="logo">S</span><span>StudyForge<small>REVISION WORKSPACE</small></span></a>
+<nav aria-label="Main navigation">
+<button data-page="dashboard"><span>⌂</span> Overview</button><button data-page="flashcards"><span>▤</span> Flashcards</button><button data-page="quizzes"><span>✓</span> Quizzes</button><button data-page="exams"><span>◷</span> Exams</button><button data-page="planner"><span>☷</span> Study planner</button></nav>
+<div class="sidebar-foot"><span class="local-dot"></span> Saved on this device<small>Open-source · No account needed</small><button class="plain" id="export">Export my data</button></div></aside>
+<main><header class="topbar"><button class="mobile-menu" id="menu" aria-label="Toggle menu">☰</button><span id="breadcrumb">Your workspace / Overview</span><span id="today"></span></header><div id="app" class="content" aria-live="polite"></div></main>
+</div>
+<dialog id="editor"><form id="edit-form"><div class="dialog-heading"><h2 id="edit-title"></h2><button type="button" class="icon-button" id="close-dialog" aria-label="Close">×</button></div><div id="fields"></div><div class="form-actions"><button type="button" class="secondary" id="cancel-dialog">Cancel</button><button type="submit" class="primary">Save</button></div></form></dialog>
+<div role="status" id="toast" class="toast" hidden></div>
+</body></html>
